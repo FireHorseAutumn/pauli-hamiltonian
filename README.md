@@ -82,6 +82,16 @@ ctest --test-dir build --output-on-failure
 - `benchmarks/`: CPU timing sweep and GPU vs CPU build comparison, both
   writing JSON with raw per-rep timings and machine metadata.
 
+## Future directions / restart
+
+- **Activation:** owner review must identify a concrete Hamiltonian-builder
+  consumer or explicitly scope a new artifact; no implementation queue is
+  active.
+- **Next action:** decide whether to reuse the builders and physics oracles,
+  preserving the measured size-dependent GPU limits.
+- **First gate:** CTest 3/3 with the 306-case bitwise and Hubbard physics
+  checks, then reproduction of the selected baseline before timing claims.
+
 ## Deeper reading
 
 - `docs/RUNGS.md`: the full record: the Pauli-string mapping, the GPU
